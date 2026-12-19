@@ -1,1 +1,1 @@
-window.KEIBA_PED={"generatedAt":"2026-12-13T09:23:20.312Z","date":"20261213","track":"札幌","races":[]};
+window.KEIBA_PED={"generatedAt":"2026-12-19T00:58:43.486Z","date":"20261219","track":"札幌","races":[]};
