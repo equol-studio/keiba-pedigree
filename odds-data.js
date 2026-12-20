@@ -1,1 +1,1 @@
-window.KEIBA_ODDS={"fetchedAt":"2026-12-19T16:43:57.825Z","date":"20261219","currentGoing":"","currentGoingTurf":"","currentGoingDirt":"","races":{}};
+window.KEIBA_ODDS={"fetchedAt":"2026-12-20T03:46:55.280Z","date":"20261220","currentGoing":"","currentGoingTurf":"","currentGoingDirt":"","races":{}};
